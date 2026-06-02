@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Souleymane Diallo | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#0b0f14;
+--card:#131a23;
+--accent:#7cc242;
+--text:#f5f5f5;
+--muted:#b8c0c8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--text)}
+nav{
+position:fixed;top:0;width:100%;z-index:1000;
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(12px);
+}
+.logo{font-weight:800;font-size:1.3rem}
+nav ul{display:flex;gap:25px;list-style:none}
+nav a{text-decoration:none;color:white;transition:.3s}
+nav a:hover{color:var(--accent)}
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+padding:0 8%;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=80');
+background-size:cover;
+background-position:center;
+}
+.hero-content{max-width:750px}
+.hero h1{
+font-size:6rem;
+line-height:.95;
+font-weight:800;
+}
+.hero h2{
+margin-top:15px;
+color:var(--accent);
+letter-spacing:2px;
+}
+.hero p{
+margin-top:20px;
+font-size:1.15rem;
+max-width:650px;
+}
+.buttons{
+display:flex;
+gap:15px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+.btn{
+padding:14px 28px;
+border-radius:999px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+.primary{background:var(--accent);color:#08100a}
+.secondary{border:1px solid white;color:white}
+.btn:hover{transform:translateY(-4px)}
+section{padding:110px 8%}
+.section-title{
+font-size:2.7rem;
+margin-bottom:30px;
+}
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+.card{
+background:var(--card);
+padding:30px;
+border-radius:22px;
+border:1px solid rgba(255,255,255,.05);
+transition:.35s;
+}
+.card:hover{transform:translateY(-8px)}
+.stats{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+.stat{
+background:#182230;
+padding:25px;
+border-radius:18px;
+text-align:center;
+}
+.stat h3{
+font-size:2rem;
+color:var(--accent);
+}
+.timeline .item{
+padding-left:22px;
+margin-bottom:25px;
+border-left:3px solid var(--accent);
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:18px;
+}
+.gallery img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:18px;
+transition:.4s;
+}
+.gallery img:hover{
+transform:scale(1.05);
+}
+.quote{
+font-size:1.3rem;
+font-style:italic;
+color:var(--muted);
+}
+footer{
+padding:70px;
+text-align:center;
+background:#070b10;
+}
+.reveal{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+.reveal.active{
+opacity:1;
+transform:none;
+}
+@media(max-width:900px){
+.hero h1{font-size:3.8rem}
+.grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Souleymane Diallo</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#vision">Vision</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<header class="hero">
+<div class="hero-content">
+<h1>Souleymane<br>Diallo</h1>
+<h2>BROOKE HIGH SCHOOL • GPA 3.4</h2>
+<p>
+Student. Volunteer. Future Entrepreneur.
+I'm passionate about helping my community through leadership, service, and creating opportunities for others. My goal is to study Business & Entrepreneurship and eventually build a company that makes a lasting impact.
+</p>
+
+<div class="buttons">
+<a href="#about" class="btn primary">Explore My Story</a>
+<a href="#vision" class="btn secondary">My Vision</a>
+</div>
+</div>
+</header>
+
+<section id="about" class="reveal">
+<h2 class="section-title">About Me</h2>
+
+<div class="grid">
+<div class="card">
+<p>
+I attend Brooke High School and maintain a 3.4 GPA. I believe leadership begins with serving others and creating positive change. Through volunteering in Boston communities, I have organized events, DJ'd community programs, participated in beach cleanups, helped run youth sports activities, and contributed to building community gardens.
+</p>
+<br>
+<p class="quote">
+"Small actions create big impacts."
+</p>
+</div>
+
+<div class="stats">
+<div class="stat"><h3>3.4</h3><p>GPA</p></div>
+<div class="stat"><h3>100+</h3><p>Volunteer Hours</p></div>
+<div class="stat"><h3>5+</h3><p>Community Projects</p></div>
+<div class="stat"><h3>Future Founder</h3><p>Career Goal</p></div>
+</div>
+</div>
+</section>
+
+<section id="impact" class="reveal">
+<h2 class="section-title">Community Impact</h2>
+
+<div class="timeline">
+<div class="item">
+<h3>Community Event Organizer</h3>
+<p>Helped organize neighborhood events in Dorchester, Boston, bringing residents together through positive activities.</p>
+</div>
+
+<div class="item">
+<h3>Volunteer DJ</h3>
+<p>Provided music and entertainment at community gatherings, youth events, and local celebrations.</p>
+</div>
+
+<div class="item">
+<h3>Beach Cleanup Volunteer</h3>
+<p>Worked with volunteers to remove trash and improve local beaches and public spaces.</p>
+</div>
+
+<div class="item">
+<h3>Youth Sports Organizer</h3>
+<p>Organized sports activities that encouraged teamwork, confidence, and healthy lifestyles for children.</p>
+</div>
+
+<div class="item">
+<h3>Community Garden Builder</h3>
+<p>Helped establish and maintain a community garden that promoted sustainability and neighborhood engagement.</p>
+</div>
+</div>
+</section>
+
+<section id="vision" class="reveal">
+<h2 class="section-title">Academic & Career Vision</h2>
+
+<div class="card">
+<p style="font-size:1.15rem">
+After graduating from high school, I plan to attend college and study <strong>Business and Entrepreneurship</strong>. My long-term goal is to build a successful company that creates jobs, solves meaningful problems, and provides opportunities for people around the world.
+</p>
+
+<br>
+
+<p style="font-size:1.15rem">
+I want my future business to combine innovation, leadership, and community impact while inspiring others to pursue their goals.
+</p>
+</div>
+</section>
+
+<section id="gallery" class="reveal">
+<h2 class="section-title">Leadership & Service Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80">
+<img src="https://images.unsplash.com/photo-1571266028243-d220c9d67d72?auto=format&fit=crop&w=1200&q=80">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1200&q=80">
+<img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80">
+<img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80">
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2 class="section-title">Let's Connect</h2>
+
+<div class="card">
+<p><strong>Name:</strong> Souleymane Diallo</p>
+<p><strong>Location:</strong> Boston, Massachusetts</p>
+<p><strong>Education:</strong> Brooke High School</p>
+<p><strong>Interest:</strong> Business, Entrepreneurship, Leadership, Community Service</p>
+</div>
+</section>
+
+<footer>
+<h2>Souleymane Diallo</h2>
+<p>Building Today. Leading Tomorrow.</p>
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+
+function revealSections(){
+reveals.forEach(section=>{
+const top=section.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+section.classList.add('active');
+}
+});
+}
+
+window.addEventListener('scroll',revealSections);
+revealSections();
+</script>
+
+</body>
+</html>
